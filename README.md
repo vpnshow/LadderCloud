@@ -24,8 +24,6 @@
 
 [立即购买梯子云套餐](https://eoht.net/serve/airport/laddercloud)
 
-本页整理梯子云(LadderCloud)机场的官网入口、新人优惠码、套餐价格、支付方式、客户端与测速记录。价格、节点和服务规则可能调整，购买前请以当前结算页为准。
-
 <a id="laddercloud-airport-overview"></a>
 
 ## 梯子云(LadderCloud)VPN怎么样？专线、客户端与解锁支持
@@ -33,7 +31,7 @@
 **梯子云(LadderCloud)** 的服务介绍以全线企业级 **IEPL 专线 + VLESS 协议**为核心，提供自研全平台 App 与通用订阅两种使用方式。对于重视上手便利和线路质量的用户，可以先月付体验，再根据常用节点表现选择更适合的付款周期。
 
 - **客户端与订阅**：自研 App 登录后即可选择节点。使用通用订阅时，桌面端可按 [Clash Verge Rev 教程](https://eoht.net/serve/antiwall/clash-verge-rev)导入，iOS 可按 [Shadowrocket 教程](https://eoht.net/serve/antiwall/shadowrocket)导入，其他系统见[客户端教程汇总](https://eoht.net/serve/antiwall/summary)。
-- **多地区节点**：服务介绍列有全球 60+ 节点及 2Gbps+ 带宽冗余；下方测速图展示香港、台湾、日本、新加坡和美国节点。带宽冗余属于服务端容量描述，不是每位用户的独享速率。
+- **多地区节点**：服务介绍列有全球 60+ 节点及 2Gbps+ 带宽冗余。
 - **流媒体与 AI**：原生 IP 节点支持 Netflix、Disney+、ChatGPT、Claude 等服务，套餐介绍另列有 YouTube 场景，适合日常观影、资料检索与 AI 工具使用。
 - **按需求选流量**：从 60GB/月的年度保活，到 125GB、350GB、750GB 和 1.6TB 的常规套餐，再到附带独享公网 IP 的私人定制专线，覆盖轻度使用、主力连接与业务需求。
 
@@ -67,20 +65,6 @@
 ## 梯子云(LadderCloud)VPN节点测速记录
 
 ![梯子云(LadderCloud)香港、台湾、日本、新加坡和美国 VLESS 节点测速图](https://i.eoht.net/airport/laddercloud_speed.webp)
-
-**历史截图摘录**：图内时间为 **2026-07-20 20:54:55（CST）**，来源为本页已有的 MiaoKo 自定义测速截图，原始提供者未记录。页脚标注珠海联通 9Gbps、32 线程，主端 4.3.3、喵速 4.7.0；本图列出 60 个 VLESS 节点。
-
-| 节点摘录 | TLS RTT | HTTPS 延迟 | 平均速度（原图） | 最高速度（原图） | UDP 类型 |
-| --- | --- | --- | --- | --- | --- |
-| 香港01 | 143ms | 1309ms | 57.16MB | 93.81MB | FullCone |
-| 台湾01 | 166ms | 1393ms | 44.55MB | 96.25MB | FullCone |
-| 日本02 | 530ms | 1348ms | 76.20MB | 111.34MB | FullCone |
-| 新加坡03 | 206ms | 966ms | 20.25MB | 58.77MB | Unknown |
-| 美国10 | 323ms | 2138ms | 83.33MB | 125.17MB | FullCone |
-
-速度两列保留图中 MB 标注，不换算为 Mbps；TLS RTT 与 HTTPS 延迟分别取自截图对应列。Unknown 保留为未确定的 UDP 类型。测速目标、单节点测试时长和复测次数未记录，摘录不构成不同运营商或晚高峰的持续速率保证。
-
-这是一份测速记录，不代表所有用户、时段或运营商都能达到同样结果。购买后建议在自己的宽带或移动网络复测，并实际打开常用的流媒体与 AI 服务。
 
 <a id="laddercloud-related-guides"></a>
 
