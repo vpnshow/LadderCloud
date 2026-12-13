@@ -10,8 +10,8 @@
 > <a href="https://eoht.net/serve/airport/laddercloud" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](#laddercloud-vpn-plans) · [查看测速记录](#laddercloud-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年度保活 ¥89/年、60GB/月，需一次支付全年费用；想先短期体验，可选 ¥25/月、125GB/月的套餐。
+> - **新人 8 折码**：`tiziyun`，适用年付套餐可在年付价上再打 8 折。
 > - **线路与使用**：主打 IEPL 专线与 VLESS 协议，可登录自研 App 使用，也可将通用订阅导入兼容客户端；页面列有流媒体与 AI 支持。
-> - **新人优惠**：新用户可用 `tiziyun` 享 8 折，购买适用的年付套餐时，在年付标价上再打 8 折。
 >
 
 梯子云(LadderCloud) 主打 **IEPL 专线、VLESS 协议和自研客户端**，既适合希望登录 App 即可连接的新手，也支持通过通用订阅使用 Clash、Shadowrocket、Sing-box 等客户端。想找便宜实用的备用梯子，可以先看年付保活方案；日常观影、AI 工具与高流量办公，则可按月度流量选择常规套餐。
